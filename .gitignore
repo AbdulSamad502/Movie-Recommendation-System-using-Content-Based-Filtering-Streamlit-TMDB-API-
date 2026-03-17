@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+model.pkl
+.env
+.DS_Store
+*.csv
+MRS/
